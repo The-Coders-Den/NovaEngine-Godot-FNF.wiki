@@ -14,6 +14,8 @@ You need your song's json, inst and vocals
 
 3. Make sure you name your chart's just the difficulty. (Ex: Not "song-hard.json", you would name it "hard.json" or whatever difficulty it is)
 
+![image](https://user-images.githubusercontent.com/96444229/233819171-a500d4a6-cc6e-4a82-9398-1a5e3d54f823.png)
+
 4. In the Freeplay menu, you select "freplaySongList.tres" in the Godot editor
 
 ![image](https://user-images.githubusercontent.com/96444229/233818970-f915caf0-5445-4dfa-ab65-f812a38fd5a0.png)
