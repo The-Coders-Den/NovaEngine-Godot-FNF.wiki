@@ -1,4 +1,4 @@
-This page talks about the basics of making a mod for Nova Engine Godot
+This page talks about the basics of making a mod for Nova Engine Godot (VERY WIP LOL)
 
 # Adding Songs
 
